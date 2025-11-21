@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schedule>
+  <day name="Wednesday 19">
+    <class time="08:10">
+      <subject>English A2 / Английский язык А2</subject>
+      <teacher>Чуркина Юлия Григорьевна</teacher>
+      <location>ауд. 3225, ул.Ломоносова, д.9, лит. Е</location>
+    </class>
+    <class time="09:50">
+      <subject>English A2 / Английский язык А2</subject>
+      <teacher>Чуркина Юлия Григорьевна</teacher>
+      <location>ауд. 3225, ул.Ломоносова, д.9, лит. Е</location>
+    </class>
+    <class time="11:30">
+      <subject>Информатика</subject>
+      <teacher>Балакшин Павел Валерьевич</teacher>
+      <location>ауд. Актовый зал (1216/0 (усл)), ул.Ломоносова, д.9, лит. М</location>
+    </class>
+    <class time="13:30">
+      <subject>Основы профессиональной деятельности</subject>
+      <teacher>Клименков Сергей Викторович</teacher>
+      <location>ауд. Актовый зал (1216/0 (усл)), ул.Ломоносова, д.9, лит. М</location>
+    </class>
+  </day>
+  <day name="Friday 21">
+    <class time="09:50">
+      <subject>Математический анализ (продвинутый уровень)</subject>
+      <teacher>Старков Александр Сергеевич</teacher>
+      <location>ауд. 1405, Кронверкский пр., д.49, лит.А</location>
+    </class>
+    <class time="11:30">
+      <subject>Математический анализ (продвинутый уровень)</subject>
+      <teacher>Попов Антон Игоревич</teacher>
+      <location>ауд. 1410, Кронверкский пр., д.49, лит.А</location>
+    </class>
+    <class time="15:30">
+      <subject>Основы дискретной математики (продвинутый уровень)</subject>
+      <teacher>Карпов Дмитрий Валерьевич</teacher>
+      <location>ауд. 2337, Кронверкский пр., д.49, лит.А</location>
+    </class>
+    <class time="17:10">
+      <subject>Основы дискретной математики (продвинутый уровень)</subject>
+      <teacher>Карпов Дмитрий Валерьевич</teacher>
+      <location>ауд. 2337, Кронверкский пр., д.49, лит.А</location>
+    </class>
+  </day>
+</schedule>
